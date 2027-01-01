@@ -1,0 +1,44 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="numpy" />
+          <option value="pandas" />
+          <option value="scipy" />
+          <option value="scikit-learn" />
+          <option value="matplotlib" />
+          <option value="seaborn" />
+          <option value="tqdm" />
+          <option value="python-dotenv" />
+          <option value="jupyter" />
+          <option value="ipykernel" />
+          <option value="torch" />
+          <option value="torchvision" />
+          <option value="torchaudio" />
+          <option value="opencv-python" />
+          <option value="pillow" />
+          <option value="albumentations" />
+          <option value="timm" />
+          <option value="ultralytics" />
+          <option value="transformers" />
+          <option value="tokenizers" />
+          <option value="datasets" />
+          <option value="sentencepiece" />
+          <option value="nltk" />
+          <option value="spacy" />
+          <option value="sentence-transformers" />
+          <option value="fastapi" />
+          <option value="uvicorn" />
+          <option value="peft" />
+          <option value="trl" />
+          <option value="bitsandbytes" />
+          <option value="gradio" />
+          <option value="openai-whisper" />
+          <option value="TTS" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
